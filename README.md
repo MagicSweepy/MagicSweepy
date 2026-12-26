@@ -19,7 +19,7 @@ Hello, I'm **Magic_Sweepy** (you can call me *Sweep* or *Sweepy*). I work on **M
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=MagicSweepy&theme=github_dark&exclude=javascript%2Cpowershell%2Cgroovy%2Crust">
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=MagicSweepy&theme=github&exclude=javascript%2Cpowershell%2Cgroovy%2Crust">
-    <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=MagicSweepy&theme=github&exclude=javascript%2Cpowershell%2Cgroovy%2Crust" alt="Core languages by commit for MagicSweepy" />
+    <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=MagicSweepy&theme=github&exclude=powershell" alt="Languages by commit for MagicSweepy" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards-mirror.vercel.app/api/cards/stats?username=MagicSweepy&theme=github_dark">
