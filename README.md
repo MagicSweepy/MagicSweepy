@@ -5,16 +5,28 @@
 
 Hello, I'm **Magic_Sweepy** (you can call me *Sweep* or *Sweepy*). I work on **Minecraft Modding** and learn **Functional Programming** out of interest. I'm a co-founder of [**MorphismMC**][MorphismMC] team.
 
-## 🔧 Usage Languages
+## 🔧 Tech Stacks
 
-> [!NOTE]\
-> The left chart only includes my personal repositories, not organization repositories.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="languages-light.svg">
+    <img src="languages-light.svg" height="48" alt="languages" />
+  </picture>
+</p>
 
-Generally, I prefer to write programs in **Kotlin** and **Scala 3**. Beyond that, I'd consider **Koka** and **Java** (21+ only).
-
-| Repository Usage Languages              | Personal Prefer Usage Language  |
-|-----------------------------------------|---------------------------------|
-| [![Top Langs][TopLangs]][GhReadmeStats] | [![Java Icon][JavaIcon]][SkillIcons] Java (Java 8, 17, 21 and 25) <br> [![Kotlin Icon][KotlinIcon]][SkillIcons] Kotlin and Kotlin DSL buildscripts <br> [![Scala Icon][ScalaIcon]][SkillIcons] Scala 3 <br> [![Gradle Icon][GradleIcon]][SkillIcons] Groovy for Gradle buildscripts <br> [![LaTeX Icon][LaTeXIcon]][SkillIcons] LaTeX (XeLaTeX) |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=MagicSweepy&theme=github_dark&exclude=javascript%2Cpowershell%2Cgroovy%2Crust">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=MagicSweepy&theme=github&exclude=javascript%2Cpowershell%2Cgroovy%2Crust">
+    <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/most-commit-language?username=MagicSweepy&theme=github&exclude=javascript%2Cpowershell%2Cgroovy%2Crust" alt="Core languages by commit for MagicSweepy" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards-mirror.vercel.app/api/cards/stats?username=MagicSweepy&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards-mirror.vercel.app/api/cards/stats?username=MagicSweepy&theme=github">
+    <img src="https://github-profile-summary-cards-mirror.vercel.app/api/cards/stats?username=MagicSweepy&theme=github" alt="GitHub statistics for MagicSweepy" />
+  </picture>
+</p>
 
 ## 📫 Personal Projects
 
@@ -31,13 +43,3 @@ Generally, I prefer to write programs in **Kotlin** and **Scala 3**. Beyond that
 [CreateFreewheeling]: https://github.com/MagicSweepy/Create-Freewheeling
 [Kato]: https://github.com/MagicSweepy/Kato
 [Natsu]: https://github.com/MagicSweepy/Natsu
-
-[TopLangs]: https://github-stats-extended.vercel.app/api/top-langs/?username=MagicSweepy&layout=donut&theme=tokyonight
-[GhReadmeStats]: https://github.com/MagicSweepy/github-readme-stats
-
-[SkillIcons]: https://skillicons.dev
-[JavaIcon]: https://skillicons.dev/icons?i=java&theme=dark&perline=50
-[KotlinIcon]: https://skillicons.dev/icons?i=kotlin&theme=dark&perline=50
-[ScalaIcon]: https://skillicons.dev/icons?i=scala&theme=dark&perline=50
-[GradleIcon]: https://skillicons.dev/icons?i=gradle&theme=dark&perline=50
-[LaTeXIcon]: https://skillicons.dev/icons?i=latex&theme=dark&perline=50
