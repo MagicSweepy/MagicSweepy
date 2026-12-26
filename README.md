@@ -28,18 +28,7 @@ Hello, I'm **Magic_Sweepy** (you can call me *Sweep* or *Sweepy*). I work on **M
   </picture>
 </p>
 
-## 📫 Personal Projects
-
-- [**GregTech Lite**][GregTechLite]: Minecraft 1.12.2 Modpack centered around GregTech CEu mod, with a lot of modification.
-- [**Create: Freewheeling**][CreateFreewheeling]: Minecraft 1.21.1 Modpack centered around Create mod and its Addon mod, with a lot of my freewheeling ideas (also have my friend's!).
-- [**Kato**][Kato]: Functional Programming Library with Higher Kinded Type format for Kotlin.
-- [**Natsu**][Natsu]: Experimental JVM language based on Kotlin, reference with Scala 3 and Koka.
-
 <!-- External Links -->
 [AvatarAuthor]: https://www.pixiv.net/users/101985156
 [AvatarSource]: https://www.pixiv.net/artworks/128732488
 [MorphismMC]: https://github.com/MorphismMC
-[GregTechLite]: https://github.com/GregTechLite
-[CreateFreewheeling]: https://github.com/MagicSweepy/Create-Freewheeling
-[Kato]: https://github.com/MagicSweepy/Kato
-[Natsu]: https://github.com/MagicSweepy/Natsu
